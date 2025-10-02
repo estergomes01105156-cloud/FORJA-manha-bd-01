@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "nome": "Morango",
+        "descricao": "Bandeja de morango com 24un",
+        "preco": 20.0,
+        "imagem": "../Imagens/morango.jpg"
+    },
+    {
+        "id": 2,
+        "nome": "Laranja",
+        "descricao": "Saco de laranja com 12un",
+        "preco": 13.50,
+        "imagem": "../Imagens/laranja.jpg"
+    },
+    {
+        "id": 3,
+        "nome": "Manga",
+        "descricao": "Saco de manga com 6un",
+        "preco": 42.50,
+        "imagem": "../Imagens/manga.jpg"
+    },
+    {
+        "id": 4,
+        "nome":"Melancia",
+        "descricao": "2un Melancia",
+        "preco": 15.0,
+        "imagem": "../imagens/melancia.jpg"
+    },
+    {
+        "id": 5,
+        "nome": "Maça",
+        "descricao": "3un maça",
+        "preco": 13.50,
+        "imagem": "../imagens/maça.jpg"
+    },
+    {
+        "id": 6,
+        "nome": "Uva",
+        "descricao": "2 cachos de Uva",
+        "preco": 15.50,
+        "imagem": "../imagens/uva.jpg"
+    },
+
+       {
+        "id": 7,
+        "nome": "Goiaba",
+        "descricao": "6un goiaba",
+        "preco": 16.00,
+        "imagem": "../imagens/goiaba.jpg"
+    },
+
+       {
+        "id": 8,
+        "nome": "Banana",
+        "descricao": "1 cacho de banana",
+        "preco": 13.00,
+        "imagem": "../imagens/banana.jpg"
+    },
+
+       {
+        "id": 9,
+        "nome": "Abacaxi",
+        "descricao": "1un abacaxi",
+        "preco": 10.00,
+        "imagem": "../imagens/abacaxi.jpg"
+    },
+    {
+        "id": 10,
+        "nome": "Amora",
+        "descricao": "1 pacote de amora",
+        "preco": 15.99,
+        "imagem": "../imagens/amora.jpg"
+    },
+
+       {
+        "id": 11,
+        "nome": "Limão",
+        "descricao": "1 pacote",
+        "preco": 13.00,
+        "imagem": "../imagens/limão.jpg"
+    }
+]
